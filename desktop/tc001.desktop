@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=TC001 Thermal Camera
+Comment=Live thermal view for TOPDON TC001 (USB 2bdf:0102)
+Exec=tc001 view
+Icon=tc001
+Terminal=false
+Categories=Graphics;
+Keywords=thermal;camera;TOPDON;TC001;infrared;
+StartupNotify=false
